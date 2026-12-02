@@ -1,0 +1,6 @@
+target/
+input.txt
+.DS_Store
+.vscode/
+.idea/
+*.swp
