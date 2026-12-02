@@ -36,7 +36,6 @@ fn main() {
 
     for _ in 0..3 {
         let mode = mode(&data).unwrap();
-        println!("{}\n", mode);
         sln *= mode;
         data.retain(|&item| item != mode);
     }
